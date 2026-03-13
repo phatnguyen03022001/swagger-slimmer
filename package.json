@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "tree": "tree -I \"node_modules|.next|.git|dist|.turbo|.swc|out\" -F -L 5"
   },
   "dependencies": {
     "next": "16.1.6",
